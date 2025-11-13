@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <link rel="stylesheet" href="style.css" />
+  <body>
+    <h1>tic-tac-toe</h1>
+    <div class="container" onclick="toggleFunction()">
+      <div
+        class="left-border top-border"
+        onclick="pClicked(this.id)"
+        id="1"
+      ></div>
+      <div class="top-border" onclick="pClicked(this.id)" id="2"></div>
+      <div
+        class="right-border top-border"
+        onclick="pClicked(this.id)"
+        id="3"
+      ></div>
+      <div class="left-border" onclick="pClicked(this.id)" id="4"></div>
+      <div class="center" onclick="pClicked(this.id)" id="5"></div>
+      <div class="right-border" onclick="pClicked(this.id)" id="6"></div>
+      <div
+        class="left-border bottom-border"
+        onclick="pClicked(this.id)"
+        id="7"
+      ></div>
+      <div class="bottom-border" onclick="pClicked(this.id)" id="8"></div>
+      <div
+        class="right-border bottom-border"
+        onclick="pClicked(this.id)"
+        id="9"
+      ></div>
+    </div>
+  </body>
+  <script>
+    count = 0;
+    function pClicked(clicked_id) {
+      count++;
+      if (count % 2 == 0) {
+        document.getElementById(clicked_id).textContent = "O";
+      } else {
+        document.getElementById(clicked_id).textContent = "X";
+      }
+    }
+    // buttons.addEventListener('click', function(event) {
+    //     const id = event.target.id;
+    //     console.log(`Button ID: ${id}`);
+    // });
+    // function toggleFunction() {
+    //     count++;
+    //     if (count % 2 == 0) {
+    //         document.getElementById(`toggle ${count}`).textContent = "X";
+    //     } else {
+    //         document.getElementById(`toggle ${count}`).textContent = "0";
+    //     }
+    // }
+  </script>
+</html>
+<!-- think (5mins), notes (10mins), yt (10mins), chat -->
